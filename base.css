@@ -1,0 +1,630 @@
+* { /*Credit: http://www.clagnut.com/blog/1287/ - used to eliminate all browsers defaults*/
+	padding:0;
+	margin:0;
+}
+
+ul, li {list-style-type: none;}
+
+html {height: 100%;} /* mb (themaninblue.com)*/
+
+body {
+	font-family: Tahoma, "Lucida Grande", Arial, sans-serif;
+	font-size: 70%;
+	margin: 0;
+	padding: 0;
+	background: #e6e6e6 url(_images/page-background-edge.png) repeat-y center top;
+	/* Credit: CSS The Missing Manual, page 317. */
+	text-align: center;
+	/* IE5 bug fix to center on page. Otherwise, it ignores value and leaves wrapper div aligned against the left edge of the window. CSS page 318. */
+	height: 100%; /*mb*/
+	}
+
+#wrapper {
+	width: 750px;
+	margin-right: auto;
+	margin-left: auto;
+	background: url(_images/backgroundtrans.gif) repeat-y right;
+	/* To fix IE bug must add this same background to container div. */
+	text-align: left;
+	/* Need to add text-align: left in wrapper because of IE 5 bug in the body tag where you have to use text-align: center; If you leave out the left align here, this inherited property makes every paragraph of text aligned in the center of the page. */
+	position: relative; /*qrayg and mb*/
+	min-height: 100%; /*qrayg and mb*/
+	height: auto !important; /*qrayg*/
+	height: 100%; /*qrqqg*/
+	}
+
+* html #wrapper {height: 100%;} /*html nonfooter - mb*/
+
+#banner { width: 750px; margin: 0;}
+
+/* Container contains both content and the sidebar */
+#container {
+	width: 100%;
+	background: url(_images/backgroundtrans.gif) repeat-y right;
+	/* To fix IE bug, had to add this same background in wrapper div */
+	float: left;
+	margin-right: -200px;
+	padding-bottom: 30px; /*qrayg and mb*/
+	}
+
+#content
+{
+	background-color: #fff;
+	margin-right: 200px;
+	}
+
+#content a {
+	text-decoration: none;
+	border-bottom: 2px dotted #aabadd;
+	}
+
+/*Use when you don't want the dotted bottom border or color on links especially images*/
+#content a.nodecoration {
+	text-decoration: none;
+	border-bottom: 0;
+	background-color: #fff;
+	}
+
+/*used contentnolinkdotted in slides and videos all 1-5 so pics removes dotted border-bottom on links*/
+#contentnolinkdotted 
+{
+	background-color: #fff;
+	margin-right: 200px;
+	}
+
+#contentnolinkdotted a {
+	border-bottom: none;
+	text-decoration: none;
+	}
+
+#contentnolinkdotted a:hover
+	{
+		color: #990000;
+		text-decoration: underline;
+		background-color: #FFC;
+	}
+/*used contentnolinkdotted in slides and videos all 1-5 so pics removes dotted border-bottom on links*/
+
+/* following used in videos and slides */
+#contentvideo {
+	background-color: #fff;
+	margin-right: 200px;
+	padding: 0 3%;
+	}
+/* above used in videos and slides*/
+
+/*used in video and slides for dotted links*/
+#contentvideo a {
+	text-decoration: none;
+	border-bottom: 2px dotted #aabadd;
+	}
+
+#navtop {
+	background: url(_images/backgroundtransnav.gif);
+	padding: 8px 0 8px 0;
+	clear: both;
+	}
+
+/*used in videos*/
+#line {
+	border-bottom: 1px solid #aabadd;
+	margin: 0 25px 0 25px;
+	clear: both;
+	margin-bottom: 5px;
+	}
+
+/* below navtop color tabs*/
+/*Credits: Dynamic Drive CSS Library */
+/*URL: http://www.dynamicdrive.com/style/ */
+
+#ddcolortabs{
+margin-left: 10px;
+padding: 0;
+width: 100%;
+background: transparent;
+voice-family: "\"}\"";
+voice-family: inherit;
+padding-left: 5px;
+}
+
+#ddcolortabs ul{
+font: bold 10px Arial, Verdana, sans-serif;
+margin:0;
+padding:0;
+list-style:none;
+}
+
+#ddcolortabs li{
+display:inline;
+margin:0 2px 0 0;
+padding:0;
+text-transform:uppercase;
+}
+
+
+#ddcolortabs a{
+float:left;
+color: white;
+background: #98afff url(_media/color_tabs_left.gif) no-repeat left top;
+margin:0 2px 0 0;
+padding:0 0 1px 1px;
+text-decoration:none;
+letter-spacing: 1px;
+}
+
+#ddcolortabs a span{
+float:left;
+display:block;
+background: transparent url(_media/color_tabs_right.gif) no-repeat right top;
+padding:4px 9px 2px 6px;
+}
+
+#ddcolortabs a span{
+float:none;
+}
+
+#ddcolortabs a:hover{
+background-color: #c0cfff;
+}
+
+#ddcolortabs a:hover span{
+background-color: #c0cfff;
+}
+
+#ddcolortabs #current a, #ddcolortabs #current span{ /*currently selected tab*/
+background-color: #c0cfff;
+}
+
+#ddcolortabsline{
+clear: both;
+padding: 0;
+width: 100%;
+height: 8px;
+line-height: 8px;
+background: #98afff;
+border-top: 1px solid #fff; /*Remove this to remove border between bar and tabs*/
+}
+/*above navtop color tabs*/
+
+h1 {
+	font-family: Arial, sans-serif;
+	color: #808080;
+	font-size: 2em;
+	margin-top: 0;
+	/*First element in content div must have margin-top: 0 when using negative margin layouts.*/
+	padding: 10px 0px 3px 25px;
+}
+
+h2 {
+	font-size: 1.6em;
+	color: #808080;
+	margin-bottom: 0;
+	padding: 5px 0px 3px 25px;
+	margin-top: 0;
+	}
+h2.recentadditions {
+	font-family: "MS Sans Serif", Geneva, sans-serif;
+	color: #900;
+	text-indent: 50px;
+	margin-bottom: 5px;}
+
+h3 {
+	font-size: 1.2em;
+	color: #808080;
+	margin-bottom: 0;
+	padding: 15px 0px 3px 25px;
+	margin-top: 0;
+	}
+
+/*use in htm as <h3 class="index">Title Here</h3>*/
+h3.index {
+	font-size: 1.2em;
+	color: #808080;
+	margin-top: 0;
+	margin-bottom: .5em;
+	padding-top: 20px;
+	}
+
+p {
+	color: #003366;
+	font-size: 1em;
+	line-height: 150%;
+	margin-top: 0;
+	margin-left: 25px;
+	padding: 0 15px 15px 0;
+	}
+/*VARIOUS paragraph styles*/
+/* In content div, must use this as <p class="lp">&nbsp;</p> for the last paragraph to make content end at footer with no white space (alistapart-negativemargins).*/
+p.lp {margin-bottom: 0;}
+
+p.spaceabove {margin-top: 2em;} /*used in legs&feet for space between table and paragraph*/
+
+p.note {
+	margin: 10px 50px;
+	padding: 0 0 0 5px;
+	border: 1px solid #73afb7;
+	background-color: #eae4ef;
+	}
+
+/*paragraph center*/
+p.center {text-align: center;}
+
+#center {text-align: center;}
+
+.new {
+	color: #003300;
+	border: 1px solid #73afb7;
+	font-size: 80%;
+	/*<span class="new">New</span>*/}
+
+.tableindent {
+	margin-left: 12%;
+	margin-top: 25px;
+	}
+
+#sidebar {
+	width: 200px;
+	float: right;
+	}
+#scroll {
+	width: 190px;
+	height: 350px;
+	overflow: auto;
+	}
+
+/* Use clearing to make sure that the footer falls below both columns and displays correctly use: <div class="clearing">&nbsp;</div> after the sidebar (alistapart-liquidmargins).*/
+.clearing {
+	height: 0;
+	clear: both;
+	}
+
+#footer
+{
+	background-color: #C9C9C9;
+	clear: both;
+	padding-top: 10px;
+	padding-bottom: 5px;
+	border-top: 1px solid #294E56;
+	text-align: center;
+	width: 750px;
+	margin-right: auto;
+	margin-left: auto;
+	position: relative; /*mb qrayg had absolute*/
+	bottom: 0 !important; /*qrayg*/
+	bottom: -1px; /*qrayg*/
+	height: 30px; /*qraqg had 40 - too big - should match the container*/
+	/*margin-top: -7.5em; mb*/
+}
+
+/*used the following index as ul class="index" in backyard bird index along with the scroll bar style which is: <div style="width: 190px; height: 280px; overflow: auto;">*/
+
+#index
+{
+	font-size: 100%;
+	line-height: 16px;
+	margin-bottom: 1px;
+	margin-top: 1px;
+	margin-left: 5px;
+	border-width: 0 0 0 1px;
+}
+
+ul.index
+	{
+	font-size:1.0em;
+	margin-left: 25px;
+	list-style: none;
+	padding: 0;
+	}
+/*used for video index indents*/
+ul ul 
+	{font-size:1.0em;
+	margin-left: .5em;
+	list-style: none;
+	padding: 0;
+	}
+/*used for video index indents*/
+ul ul ul
+	{font-size:1.0em;
+	margin-left: .5em;
+	list-style: none;
+	padding: 0;
+	}
+
+/*used in byb and critters for individual index of video clips*/
+.videoclipsindex {font-size:.8em; margin: 0 0 0 15px;}
+.videoclipsindex li {font-size:1.2em; padding: 1px 0;}
+
+
+/*OLD below USE above then delete. The below used in byb and critters for list of videos below h1*/
+
+.clipsindex li {margin: 0 0 5px 25px;}
+.clipsindex li li {
+	padding: 1px;
+	margin: 0 0 1px 5px;
+	}
+	
+/*above used in byb and critters for list of videos below h1*/
+
+/*------------------------------------------------------------------------*/
+/*List used in the #content section.*/
+
+ul.contentlist
+	{
+	color: #131840;
+	text-indent: 50px;
+	line-height: 120%;
+	list-style: none;
+	margin: 0 0 15px 0;
+	}
+/*------------------------------------------------------------------------*/
+
+	a:link
+	{
+		color: #990000;
+		text-decoration: none;
+	}
+	
+	a:visited
+	{
+		color: #663300;
+		text-decoration: none;
+	}
+	
+	a:hover
+	{
+		color: #990000;
+		text-decoration: underline;
+		background-color: #FFC;
+	}
+	
+	a:active
+	{
+		color: #002927;
+		text-decoration: none;
+	}
+/*------------------------------------------------------------------------*/
+
+.imgtitle {
+	text-align: center;
+	color: #3d0011;
+	font-size: 1em;
+	padding: 3px 0 15px 0;
+	}
+
+.img {
+	padding: 12px 12px 0px 12px;
+	text-align: center;
+	clear: both;
+	border: none;/*used to eliminate browser display differences by zeroing out the normal browser styles CSS 392*/
+	}
+
+/*used in sound file image of waveform and spectrogram*/
+.imgsound {
+	padding: 12px 12px 0px 60px;
+	clear: both;
+	border: none;/*used to eliminate browser display differences by zeroing out the normal browser styles CSS 392*/
+	}
+
+
+
+
+.img p {
+	font: 1.1em/normal Arial, Helvetica, sans-serif;
+	text-align: center;
+	margin: 4px 0 0 0;
+	height: 4em;
+}
+
+/* below used in videos and slide .htm files */
+
+#videocenter {
+	text-align: center;/*centers movie in container*/
+	margin-top: 8px;
+	}
+
+/* no longer used in Video files for title under video
+#videotitle {
+	text-align: center;
+	color: #3d0011;
+	font-size: 1.1em;
+	margin: 1px 0 0px 0;
+	padding: 1%;
+	}
+
+
+#imgtitlevideo
+	{
+	color: white;
+	font-size: 100%;
+	}
+*/
+
+#imgtitlevideosub {
+	text-align: center;
+	color: #3d0011;
+	padding: 0 0 6px 0;
+	font-size: .9em;
+	}
+
+#videoblockquote {
+	margin: 0 5% 0 5%;
+	}
+
+/* above used in videos and slide .htm files */
+
+/*===================================================================*/
+/*below used in video LOGS 01-05 and all*/
+
+.figure {
+	float: left;
+	width: 135px;
+	margin: 0px 10px 10px 10px;
+}
+
+.photo img {
+	border: 1px solid #666;
+	padding: 4px;
+}
+
+.figure p {
+	font: 1em/normal Arial, Helvetica, sans-serif;
+	text-align: center;
+	margin: 3px 0 0 3px;
+	height: 3em;
+	padding: 0 4px;
+}
+
+/* IE 5/6 border erase bug */
+* html #gallery {
+	width: 100%;
+}
+
+/* IE 5 placement bug */
+* html #gallery img {
+	width: 100%;
+}
+
+/*above used in video logs 01-05 and all*/
+
+/*below used in slideshow*/
+
+.figureslides {
+	float: left;
+	width: 100px;
+	margin: 0px 10px 10px 10px;
+}
+
+.photoslides img {
+	border: 1px solid #666;
+	padding: 4px;
+}
+
+.figureslides p {
+	font: 1em/normal Arial, Helvetica, sans-serif;
+	text-align: center;
+	width: 100px;/*added this from orig above to keep text from wrapping*/
+	margin: 3px 0 0 2px;
+	padding: 0 4px;
+}
+/*above used in slideshow*/
+
+.figurepadding { padding: 0 35% 0 15%;}
+
+/*used imgcenter on vaidation images*/
+.imgcenter {
+	padding: 8px 0 0 30px;
+	text-align: center;
+	clear: both;
+	border: none;/*used to eliminate browser display differences by zeroing out the normal browser styles CSS 392*/
+	}
+
+
+blockquote {
+	margin: 10px 50px 10px 30px;
+	}
+
+/*below used marginlefts with floatleft in birds101, whoswho, other double image files and slides*/
+.marginright30 {margin-right:30px;}/*used for validate images*/
+.marginleft15 {margin-left: 15px;}/*used in checklist*/
+.marginleft25 {margin-left: 25px;}/*used in 101 whos who*/
+.marginleft85 {margin-left: 85px;}/*used in birds 101 wings, posture, slides*/
+
+div.width88 {width: 88px;} /*used with validation images*/
+div.width100 {width: 100px;} /*used in slideshows.htm*/
+div.width120 {width: 120px;} /*used in donations.htm*/
+div.width144 {width: 144px;} /*used in birds 101 wings*/
+div.width150 {width: 150px;} /*used in habitat natural enemies*/
+div.width175 {width: 175px;} /*used in habitat nest and eggs*/
+div.width200 {width: 200px;} /*used in habitat salamanders*/
+div.width216 {width: 216px;} /*used in birds 101 whos who*/
+
+
+/*IE double margin bug happens when using floats with a defined left margin. If you incorporate display: inline into the float, it's suppose to work; or put a box around the float using a margin. See http://www.positioniseverything.net/explorer/doubled-margin.html*/
+
+div.floatleftcenter {/*used for nests & eggs single/double*/
+	float: left;
+	text-align: center;
+	padding: 70px 10px 10px 10px;
+	color: #3d0011;
+	}
+
+
+div.floatleft {
+	float: left;
+	text-align: center;
+	padding: 10px 10px;
+	color: #3d0011;
+	}
+
+div.pfloatleft { /*used in Who's Who for ID paragraph following image*/
+	text-align: left;
+	font-size: 1em;
+	color: #003366;
+	height: 3em;
+	padding: 5px 1px 0 1px;
+	}
+
+div.clear {
+	clear: both;
+	}
+/* above used marginlefts with floatleft in birds101, whoswho, other double image files*/
+
+/*used in birds 101 tables */
+table td {
+	text-align:left;
+	padding: 4px;
+	}
+table img {text-align: center;}
+
+
+/*below in contact.htm*/
+p.quoteoblique {
+	font-style: oblique;
+	text-align: center;
+	color: #1c356b;
+	font-size: 100%
+	}
+	
+#author {
+	font-size: 100%;
+	text-align: center;
+	color: #3d0011;
+	}
+/*above in contact.htm*/
+
+/*below in habitat native plants wildlife*/
+.quoteobliqueindent {
+	font-style: oblique;
+	margin: 5px 0 0 100px;
+	color: #1c356b;
+	font-size: 100%
+	}
+	
+#authorindent {
+	font-size: 100%;
+	margin: 5px 0 20px 125px;
+	color: #3d0011;
+	}
+/*above in habitat native plants wildlife*/
+
+/*used for donation button*/
+#form {text-align: center;}
+
+em {padding: 0 3px 0 0;}
+
+/* hides the second object from all versions of IE */
+* html object.mov {
+	display: none;
+}
+
+/* displays the second object in all versions of IE apart from 5 on PC */
+* html object.mov/**/ {
+	display: inline;
+}
+
+/* hides the second object from all versions of IE >= 5.5 */
+* html object.mov {
+	display/**/: none;
+	}
+
+/*Thanks to http://www.alistapart.com/articles/negativemargins/ for use in this web site design. Thank also given to "CSS The Missing Manual" by David Sawyer McFarland.*/
